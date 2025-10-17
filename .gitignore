@@ -29,7 +29,6 @@ lerna-debug.log*
 pnpm-debug.log*
 
 # Package manager lock files
-package-lock.json
 yarn.lock
 pnpm-lock.yaml
 .pnpm-store/
@@ -63,7 +62,6 @@ build/Release
 jspm_packages/
 
 # TypeScript cache
-*.tsbuildinfo
 
 # Optional npm cache directory
 .npm
@@ -106,13 +104,11 @@ out/
 
 # Nuxt.js build / generate output
 .nuxt/
-dist/
 .output/
 .nitro/
 
 # Gatsby files
 .cache/
-public/
 .gatsby-cache/
 
 # Storybook build outputs
@@ -121,7 +117,6 @@ public/
 storybook-static/
 
 # Vite
-dist/
 .vite/
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
@@ -712,7 +707,6 @@ webpack-stats.json
 .prettierignore
 
 # TypeScript
-*.tsbuildinfo
 .tscache/
 
 # Babel
